@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanyu Eco Haven | Eco-Tourism Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Amanyu Eco Haven</h1>
+    <p>Where Nature and Humanity Breathe as One 🌿</p>
+  </header>
+
+  <nav>
+    <a href="#about">Home</a>
+    <a href="#offer">Experiences</a>
+    <a href="#sustain">Sustainability</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about" class="fade">
+      <h2>Our Story</h2>
+      <p>
+        Inspired by Kalidasa’s <i>Abhijnanasakuntalam</i>, Amanyu Eco Haven began as a small idea — that people and nature can live in gentle balance.
+        Here, you can slow down, breathe, and re-learn how to be part of the living world.
+      </p>
+      <p>
+        It’s a place for simple stays, slow walks, and evenings under the stars.
+      </p>
+    </section>
+
+    <section id="offer" class="fade">
+      <h2>What You’ll Experience</h2>
+      <div class="features">
+        <article class="card">
+          <h3>Eco-Friendly Cottages</h3>
+          <p>Natural materials, cool interiors, and views that change with the light.</p>
+        </article>
+        <article class="card">
+          <h3>Forest Trails & Bird Watching</h3>
+          <p>Guided walks with local naturalists — every trail tells a story.</p>
+        </article>
+        <article class="card">
+          <h3>Organic Farm Life</h3>
+          <p>Harvest, cook, and taste food that grew where you stood.</p>
+        </article>
+        <article class="card">
+          <h3>Nature Workshops</h3>
+          <p>Planting, herbal gardens, and eco-art sessions for all ages.</p>
+        </article>
+        <article class="card">
+          <h3>Cultural Evenings</h3>
+          <p>Folk music, poetry, and simple performances by the community.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sustain" class="fade">
+      <h2>Our Green Promise</h2>
+      <p>We follow practices that protect the land and support local people.</p>
+      <ul>
+        <li>Solar-powered energy</li>
+        <li>Rainwater harvesting</li>
+        <li>Plastic-free policies</li>
+        <li>Local employment & women-led initiatives</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="fade">
+      <h2>Gallery</h2>
+      <p>Click any image to view it full-size. (Images are loaded from Unsplash.)</p>
+      <div class="gallery-grid">
+        <a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80" target="_blank">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=60" alt="Forest View">
+        </a>
+        <a href="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1600&q=80" target="_blank">
+          <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=900&q=60" alt="Eco Cottage">
+        </a>
+        <a href="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80" target="_blank">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=60" alt="Mountain Trail">
+     
+        <a href="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80" target="_blank">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=60" alt="Nature Path">
+        </a>
+        <a href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80" target="_blank">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=60" alt="Eco Garden">
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="fade">
+      <h2>Get in Touch</h2>
+      <p>Questions? Ideas? A nature story to share? Drop a comment below — we read every one.</p>
+
+      <div class="comment-box">
+        <h3>Leave a Comment 🌸</h3>
+        <form id="commentForm">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <textarea id="comment" rows="4" placeholder="Write your comment..." required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Amanyu Eco Haven | Built with ❤️ for Nature</p>
+  </footer>
+
+  <script>
+    // Simple front-end comment handler (shows alert)
+    document.getElementById('commentForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim() || 'Friend';
+      // In a real site we'd send the comment to a backend here.
+      alert('Thank you for your comment, ' + name + '! 🌿');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
